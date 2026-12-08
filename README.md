@@ -4,7 +4,7 @@
 [![MongoDB](https://img.shields.io/badge/MongoDB-6.0%2B%20%7C%207.0%2B-47A248.svg?style=flat&logo=mongodb)](https://www.mongodb.com/)
 [![Motor](https://img.shields.io/badge/Motor-3.3+-13AA52.svg)](https://motor.readthedocs.io/)
 [![SQLite/MySQL](https://img.shields.io/badge/RDBMS-SQL_Polyglot-003B57.svg?logo=sqlite)](https://sqlite.org)
-[![Tests](https://img.shields.io/badge/Tests-13%2F13%20PASSED-10B981.svg)]()
+[![tests](https://github.com/chsushen/mongopolyglot-enterprise/actions/workflows/tests.yml/badge.svg)](https://github.com/chsushen/mongopolyglot-enterprise/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 **MongoPolyglot Enterprise** is a dual-engine database engineering platform designed for exploring polyglot persistence, advanced MongoDB aggregation pipelines, index latency profiling, and multi-document ACID transactions. 
